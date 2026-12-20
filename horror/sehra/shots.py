@@ -55,7 +55,7 @@ def tod(f, d, L, t, i, *_):
 # ================================================================ 0 JHALAK
 s(0, "haveli_raat", V(2716, 820, 3000), V(2716, 840, 2500), g="n", fogg=.4)
 s(A("0.2", -.1), "farsh", V(2716, 900, 2600), V(2716, 960, 2200), g="n", post=drip)
-s(A("0.3", -.1), "kamra", V(2716, 800, 2600), V(2716, 760, 2100), [P("faisal_back", 2600, 1050, 1460), M("m_saya", 3050, 1500, 1460, l="sil", al=(0., .85))], g="dark")
+s(A("0.3", -.1), "kamra", V(2716, 800, 2600), V(2716, 760, 2100), [P("faisal_back", 2600, 1050, 1460), M("m_saya", 3050, 1500, 1460, l="sil", al=.8)], g="dark")
 s(A("0.4", -.1), "kamra", V(2716, 700, 2400), V(2700, 700, 1900), [P("faisal_sleep", 2716, 300, 1300)], g="dark")
 m(T("0.4", "aur", 0, -.1), "m_haath", x=(300, 760), y=330, z=(1.0, 1.15), rot=(8, 0), bg="kamra", g="dark", light="dim", red=0)
 m(A("0.5", -.1), "m_band", x=960, y=430, z=(1.05, 1.25), bg="kamra", g="black", light="dim", red=0)
@@ -228,7 +228,6 @@ m(A("8.20", -.05), "m_k_insaan", y=430, z=(1.0, 1.08), bg="sehan_raat", g="dark"
 s(A("8.21", -.1), "kuan", V(2716, 760, 2400), V(2716, 760, 2000), [M("m_s_walk", (2200, 2650), 1350), P("bareabba_beg", 2900, 900), P("haris_front", 1600, 900)], g="n")
 s(C_["khoon0"], "kuan", V(2716, 760, 2400), V(2716, 760, 2100), g="dark", post=shadowwall)
 s(C_["khoon"], "kuan", V(2716, 1100, 1500), V(2716, 1150, 1250), g="dark", post=lambda f, d, L, t, i, S, r: blood(f, d, L, t, i, S, r, 2716, 1230, 1.))
-prop(C_["khoon"] + 1.2, "p_kaalar", (1.0, 1.08), "kuan", g="dark", light="dim", rot=(-90, -92), post=lambda f, d, L, t, i: f * np.float32((.8, .8, 1.25)))
 s(A("8.22", -.1), "kuan", V(2716, 760, 2200), V(2716, 760, 1800), [M("m_k_insaan", 2716, 700, 1300, l="warm"), P("bibijaan_front", 1800, 850)], g="n")
 s(C_["raakh"], "kuan", V(2716, 760, 2000), V(2716, 760, 1700), [M("m_k_raakh", 2716, 1000, l="warm")], g="n")
 m(T("8.23", "aakhir", 0, -.1), "m_k_aankh", y=420, z=(.9, 1.05), bg="kuan", g="dark", light="warm", red=0)

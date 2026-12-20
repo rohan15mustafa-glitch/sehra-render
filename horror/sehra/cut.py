@@ -118,7 +118,7 @@ def body(ch, m, C):
     """front pose se qareeb wale scene ka jism (10x, gardan (620,60) par) + r"""
     a = m[..., 3] > 90; h = a.shape[0]; wd = a.sum(1)
     top = np.argmax(wd > 0); hh = h - top
-    hw = np.median(wd[top + int(.04 * hh):top + int(.11 * hh)])
+    hw = np.percentile(wd[top:top + int(.12 * hh)], 90)
     nb = top + int(.12 * hh) + int(np.argmin(wd[top + int(.12 * hh):top + int(.2 * hh)]))
     xs = np.where(a[nb])[0]; nx = int((xs.min() + xs.max()) / 2) if len(xs) else m.shape[1] // 2
     r = C["hw"] / max(hw, 1)

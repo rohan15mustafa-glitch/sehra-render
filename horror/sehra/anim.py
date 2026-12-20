@@ -426,7 +426,7 @@ def eyeset(ch):
     """aankhon ki jagah sheet ke 'yell' chehre se khud"""
     if ch not in _E:
         C, E_, sk = SHEET[ch], None, None
-        if "yell" in C["hn"]:
+        if "yell" in C["hn"] and ch not in ("bareabba", "bibijaan"):          # motiya / boorhi aankhein: apni drawing hi
             cy = (C["eye"][1] - C["hy"][0]) * 4
             u = lambda n: np.dstack([spr(n)[..., :3] / np.maximum(spr(n)[..., 3:], .02), spr(n)[..., 3]])
             E_ = CH.dhoondo(u(f"h_{ch}_yell"), 212 + (C["eye"][0] - C["hx"]) * 4, cy, 36)
