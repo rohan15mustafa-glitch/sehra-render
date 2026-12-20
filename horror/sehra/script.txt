@@ -1,0 +1,152 @@
+0.1|R|Hamari haveli mein dulhe sehra nahi pehente.|हमारी हवेली में दूल्हे सेहरा नहीं पहनते।
+0.2|R|Kyunke raat ko koi aata hai. Geele paon. Tip. Tip.|क्योंकि रात को कोई आता है। गीले पांव। टिप। टिप।
+0.3|R|Woh dulhe ke peeche khara hota hai, aur kehta hai, jhuko.|वो दूल्हे के पीछे खड़ा होता है, और कहता है, झुको।
+0.4|R|Us raat sehra mere bhai ke sar par tha. Aur kisi ki lambi ungliyan us ke maathe par utar rahi thin.|उस रात सेहरा मेरे भाई के सर पर था। और किसी की लंबी उंगलियां उस के माथे पर उतर रही थीं।
+0.5|R|Phir main ne ghaur se dekha. Woh ungliyan nahi thin.|फिर मैं ने ग़ौर से देखा। वो उंगलियां नहीं थीं।
+1.1|R|Yeh sab teen raat pehle shuru hua.|ये सब तीन रात पहले शुरू हुआ।
+1.2|R|Mera naam Haris hai. San unnees sau chhiyanwe. Jhelum ke paas ek gaon, Kot Murad. Mere bare bhai Faisal ki shaadi thi.|मेरा नाम हारिस है। सन उन्नीस सौ छियानवे। जेहलम के पास एक गांव, कोट मुराद। मेरे बड़े भाई फ़ैसल की शादी थी।
+1.3|R|Haveli mein sab kuch tha. Dhol, genda, deghein. Bas ek cheez mana thi. Sehra.|हवेली में सब कुछ था। ढोल, गेंदा, देगें। बस एक चीज़ मना थी। सेहरा।
+1.4|B|Is ghar mein koi dulha sehra nahi pehnega. Na aaj, na kabhi.|اس گھر میں کوئی دولہا سہرا نہیں پہنے گا۔ نہ آج، نہ کبھی۔
+1.5|R|Yeh Bare Abba the, mere dada. Sattattar saal ke. Aankhon mein safed motiya, magar poora gaon un se darta tha.|ये बड़े अब्बा थे, मेरे दादा। सतत्तर साल के। आंखों में सफ़ेद मोतिया, मगर पूरा गांव उन से डरता था।
+1.6|F|Aap ne khud to pehna tha, Bare Abba. Baithak mein tasveer lagi hai.|آپ نے خود تو پہنا تھا، بڑے ابا۔ بیٹھک میں تصویر لگی ہے۔
+1.7|B|Us din kisi ne mera chehra nahi dekha, beta. Sehra cheez hi aisi hai.|اس دن کسی نے میرا چہرہ نہیں دیکھا، بیٹا۔ سہرا چیز ہی ایسی ہے۔
+1.8|B|Phir tumhare taya Akbar ne pehna. Subah kuan se mile. Phir chacha Nasir ne.|پھر تمہارے تایا اکبر نے پہنا۔ صبح کنویں سے ملے۔ پھر چچا ناصر نے۔
+1.9|H|Aur woh?|और वो?
+1.10|B|Usi kuan se.|اسی کنویں سے۔
+1.11|R|Peeche khari ghori achanak cheekh uthi. Us ne rassi tor di. Woh kuan ko dekh rahi thi. Aur kuan ki mundair par, ek geele haath ka nishan tha.|पीछे खड़ी घोड़ी अचानक चीख़ उठी। उस ने रस्सी तोड़ दी। वो कुएं को देख रही थी। और कुएं की मुंडेर पर, एक गीले हाथ का निशान था।
+1.12|R|Kone mein meri dadi baithi thin. Sab unhein Bibi Jaan kehte the. Woh sui se motiye ke phool piro rahi thin. Unhon ne sar tak nahi uthaya.|कोने में मेरी दादी बैठी थीं। सब उन्हें बीबी जान कहते थे। वो सुई से मोतिये के फूल पिरो रही थीं। उन्हों ने सर तक नहीं उठाया।
+1.13|R|Bibi Jaan bolti nahi thin. Apni shaadi ki raat ke baad, kisi ne un ki awaaz nahi suni. Pachpan saal.|बीबी जान बोलती नहीं थीं। अपनी शादी की रात के बाद, किसी ने उन की आवाज़ नहीं सुनी। पचपन साल।
+1.14|B|Ek baat yaad rakhna. Raat ko koi kahe, jhuko, to jhukna mat. Chahe awaaz kisi ki bhi ho.|ایک بات یاد رکھنا۔ رات کو کوئی کہے، جھکو، تو جھکنا مت۔ چاہے آواز کسی کی بھی ہو۔
+1.15|R|Phir unhon ne mujhe paas bulaya, aur aadat ke mutabiq mera kaalar pakar liya.|फिर उन्हों ने मुझे पास बुलाया, और आदत के मुताबिक़ मेरा कॉलर पकड़ लिया।
+1.16|B|Jhuko, beta. Theek kar doon.|جھکو، بیٹا۔ ٹھیک کر دوں۔
+1.17|R|Aur main jhuk gaya. Main hamesha jhuk jata tha.|और मैं झुक गया। मैं हमेशा झुक जाता था।
+2.1|R|Us raat Faisal bhai mujhe seerhiyon mein le gaye.|उस रात फ़ैसल भाई मुझे सीढ़ियों में ले गए।
+2.2|F|Pichhli kothri mein purana sehra para hai. Bas ek tasveer khinchwani hai, yaar. Le aa.|پچھلی کوٹھری میں پرانا سہرا پڑا ہے۔ بس ایک تصویر کھنچوانی ہے، یار۔ لے آ۔
+2.3|H|Aur jo Bare Abba ne kaha?|और जो बड़े अब्बा ने कहा?
+2.4|F|Purane log hain. Kuan mein paon phisal jata hai, Haris. Sehre se koi nahi marta.|پرانے لوگ ہیں۔ کنویں میں پاؤں پھسل جاتا ہے، حارث۔ سہرے سے کوئی نہیں مرتا۔
+2.5|R|Us kothri par hamesha taala hota tha. Us raat taala khula tha.|उस कोठरी पर हमेशा ताला होता था। उस रात ताला खुला था।
+2.6|R|Sandooq mein laal kapra tha, aur kapre mein sehra. Sunehri taarein, motiye ki lambi lariyan. Pachpan saal purana. Aur phool taaza the.|संदूक़ में लाल कपड़ा था, और कपड़े में सेहरा। सुनहरी तारें, मोतिये की लंबी लड़ियां। पचपन साल पुराना। और फूल ताज़ा थे।
+2.7|R|Main ne haath lagaya. Lariyan geeli thin. Aur mere peeche, farsh par. Tip.|मैं ने हाथ लगाया। लड़ियां गीली थीं। और मेरे पीछे, फ़र्श पर। टिप।
+2.8|R|Main mura. Koi nahi tha. Bas geele paon ke nishan. Darwaze se mere peeche tak aaye hue. Wapas jane ka koi nishan nahi tha.|मैं मुड़ा। कोई नहीं था। बस गीले पांव के निशान। दरवाज़े से मेरे पीछे तक आए हुए। वापस जाने का कोई निशान नहीं था।
+2.9|R|Faisal bhai ne sheeshe ke saamne sehra bandha, aur hans pare.|फ़ैसल भाई ने शीशे के सामने सेहरा बांधा, और हंस पड़े।
+2.10|F|Kaisa lag raha hoon?|کیسا لگ رہا ہوں؟
+2.11|H|Bilkul Bare Abba ki jawani.|बिल्कुल बड़े अब्बा की जवानी।
+2.12|R|Main ne camera aankh se lagaya. Sheeshe mein Faisal bhai the. Aur un ke peeche, ek aur dulha.|मैं ने कैमरा आंख से लगाया। शीशे में फ़ैसल भाई थे। और उन के पीछे, एक और दूल्हा।
+2.13|R|Darwaze se ooncha. Kaali bheegi sherwani. Gardan ek taraf giri hui. Us ke chehre par bhi sehra tha. Magar us ki lariyan bandhi hui nahi thin. Us ke maathe se ugi hui thin.|दरवाज़े से ऊंचा। काली भीगी शेरवानी। गर्दन एक तरफ़ गिरी हुई। उस के चेहरे पर भी सेहरा था। मगर उस की लड़ियां बंधी हुई नहीं थीं। उस के माथे से उगी हुई थीं।
+2.14|R|Flash chamka. Sheeshe mein sirf Faisal bhai reh gaye.|फ़्लैश चमका। शीशे में सिर्फ़ फ़ैसल भाई रह गए।
+2.15|H|Bhai, sehra utaro. Abhi utaro!|भाई, सेहरा उतारो। अभी उतारो!
+2.16|F|Utaar raha hoon. Haris, yeh gaanth nahi khul rahi.|اتار رہا ہوں۔ حارث، یہ گانٹھ نہیں کھل رہی۔
+3.1|R|Hum ne qainchi se gaanth kaati. Sehra wapas sandooq mein, kothri par taala. Aur main ne kisi ko kuch nahi bataya. Yeh meri doosri ghalti thi.|हम ने क़ैंची से गांठ काटी। सेहरा वापस संदूक़ में, कोठरी पर ताला। और मैं ने किसी को कुछ नहीं बताया। ये मेरी दूसरी ग़लती थी।
+3.2|R|Subah main baithak mein us tasveer ke saamne khara raha. Ghori par jawan Bare Abba. Dulhe ki erhi jooti se bahar latak rahi thi. Jaise jooti kisi aur ki ho.|सुबह मैं बैठक में उस तस्वीर के सामने खड़ा रहा। घोड़ी पर जवान बड़े अब्बा। दूल्हे की एड़ी जूती से बाहर लटक रही थी। जैसे जूती किसी और की हो।
+3.3|R|Main ne socha, nayi jooti tang hoti hai.|मैं ने सोचा, नई जूती तंग होती है।
+3.4|R|Dopahar ko main kuan ke paas se guzra. Bibi Jaan wahan akeli khari thin. Ek ek kar ke, kuan mein phool gira rahi thin.|दोपहर को मैं कुएं के पास से गुज़रा। बीबी जान वहां अकेली खड़ी थीं। एक एक कर के, कुएं में फूल गिरा रही थीं।
+3.5|H|Bibi Jaan? Yeh kis ke liye hain?|बीबी जान? ये किस के लिए हैं?
+3.6|R|Unhon ne honton par ungli rakhi. Aur kuan ke andar se, kisi ne phool pakar liya. Paani mein girne ki awaaz aayi hi nahi.|उन्हों ने होंटों पर उंगली रखी। और कुएं के अंदर से, किसी ने फूल पकड़ लिया। पानी में गिरने की आवाज़ आई ही नहीं।
+3.7|R|Ab mujhe samajh nahi aa rahi thi ke main darun kis se. Kuan wale se, ya apni dadi se.|अब मुझे समझ नहीं आ रही थी कि मैं डरूं किस से। कुएं वाले से, या अपनी दादी से।
+3.8|R|Doosri raat mehndi thi. Dhol baj raha tha. Aur har thaap ke beech mujhe ek aur awaaz aa rahi thi. Tip.|दूसरी रात मेहंदी थी। ढोल बज रहा था। और हर थाप के बीच मुझे एक और आवाज़ आ रही थी। टिप।
+3.9|R|Pehle gali mein. Phir sehan mein. Mehmanon ke darmiyan geele paon ke nishan bante ja rahe the, aur un par khara koi nahi tha.|पहले गली में। फिर सेहन में। मेहमानों के दरमियान गीले पांव के निशान बनते जा रहे थे, और उन पर खड़ा कोई नहीं था।
+3.10|R|Nishan Faisal bhai ki kursi ke peeche aa kar ruk gaye.|निशान फ़ैसल भाई की कुर्सी के पीछे आ कर रुक गए।
+3.11|R|Oopar shamiyane se phoolon ki lariyan latak rahi thin. Main ne ginin. Ek lari zyada thi.|ऊपर शामियाने से फूलों की लड़ियां लटक रही थीं। मैं ने गिनीं। एक लड़ी ज़्यादा थी।
+3.12|R|Aur woh Faisal bhai ke baal chhoo rahi thi.|और वो फ़ैसल भाई के बाल छू रही थी।
+3.13|H|Bhai, utho! Wahan se utho!|भाई, उठो! वहां से उठो!
+3.14|F|Haris, pagal ho gaya hai? Sab dekh rahe hain.|حارث، پاگل ہو گیا ہے؟ سب دیکھ رہے ہیں۔
+3.15|R|Sab mujhe dekh rahe the. Oopar ab sirf phool the.|सब मुझे देख रहे थे। ऊपर अब सिर्फ़ फूल थे।
+3.16|R|Kamre mein aa kar Faisal bhai ne darwaza band kiya, aur woh baat batayi jo unhon ne sab se chhupayi thi.|कमरे में आ कर फ़ैसल भाई ने दरवाज़ा बंद किया, और वो बात बताई जो उन्हों ने सब से छुपाई थी।
+3.17|F|Haris, jab Abbu guzre the, main ne tujh se kya kaha tha?|حارث، جب ابو گزرے تھے، میں نے تجھ سے کیا کہا تھا؟
+3.18|H|Ke aap mujhe kabhi akela nahi chhorenge.|कि आप मुझे कभी अकेला नहीं छोड़ेंगे।
+3.19|F|To phir sun. Aur Bare Abba ko mat batana.|تو پھر سن۔ اور بڑے ابا کو مت بتانا۔
+3.20|F|Kal raat koi mere sirhane khara tha. Keh raha tha, jhuko, sehra theek kar doon.|کل رات کوئی میرے سرہانے کھڑا تھا۔ کہہ رہا تھا، جھکو، سہرا ٹھیک کر دوں۔
+3.21|H|Aap ne us ki shakal dekhi?|आप ने उस की शक्ल देखी?
+3.22|F|Nahi. Magar awaaz jaani pehchani thi. Jaise bachpan se sun raha hoon.|نہیں۔ مگر آواز جانی پہچانی تھی۔ جیسے بچپن سے سن رہا ہوں۔
+3.23|H|Aap jhuke to nahi the?|आप झुके तो नहीं थे?
+3.24|F|Main neend mein tha, Haris. Mujhe yaad nahi.|میں نیند میں تھا، حارث۔ مجھے یاد نہیں۔
+3.25|R|Un ke maathe par ek baareek laal lakeer thi. Jaise kisi ne wahan kuch seene ki koshish ki ho.|उन के माथे पर एक बारीक लाल लकीर थी। जैसे किसी ने वहां कुछ सीने की कोशिश की हो।
+3.26|R|Us raat main darwaze se peeth laga kar baitha. Khirki band. Kundi band. Haath mein laathi.|उस रात मैं दरवाज़े से पीठ लगा कर बैठा। खिड़की बंद। कुंडी बंद। हाथ में लाठी।
+3.27|R|Raat ke do baje, kuch khirka. Main ne laathi utha li.|रात के दो बजे, कुछ खड़का। मैं ने लाठी उठा ली।
+3.28|R|Billi thi. Main apne aap par hans para.|बिल्ली थी। मैं अपने आप पर हंस पड़ा।
+3.29|F|Kya hua?|کیا ہوا؟
+3.30|H|Kuch nahi, bhai. So jaen. Main jaag raha hoon.|कुछ नहीं, भाई। सो जाएं। मैं जाग रहा हूं।
+3.31|R|Phir main ne dekha ke billi mujhe nahi dekh rahi. Woh chhat ko dekh rahi thi.|फिर मैं ने देखा कि बिल्ली मुझे नहीं देख रही। वो छत को देख रही थी।
+3.32|R|Woh chhat se ulta latak raha tha. Us ki lariyan neeche utar kar Faisal bhai ke chehre par phir rahi thin. Aahista. Jaise andha aadmi kisi ka chehra parhta hai.|वो छत से उल्टा लटक रहा था। उस की लड़ियां नीचे उतर कर फ़ैसल भाई के चेहरे पर फिर रही थीं। आहिस्ता। जैसे अंधा आदमी किसी का चेहरा पढ़ता है।
+3.33|G|Jhuko. Sehra theek kar doon.|झुको। सेहरा ठीक कर दूं।
+4.1|R|Main ne laathi ghumayi. Lariyan ruk gayin. Phir sab ek saath meri taraf murin.|मैं ने लाठी घुमाई। लड़ियां रुक गईं। फिर सब एक साथ मेरी तरफ़ मुड़ीं।
+4.2|R|Aur parde ki tarah khul gayin.|और पर्दे की तरह खुल गईं।
+4.3|R|Andar chehra tha. Raakh jaisa safed. Aankhon ki jagah do gehre kuan, aur bohat neeche, ek ek laal nuqta. Us ka jabra seene tak khula. Aur daanton mein motiye ke phool phanse hue the.|अंदर चेहरा था। राख जैसा सफ़ेद। आंखों की जगह दो गहरे कुएं, और बहुत नीचे, एक एक लाल नुक़्ता। उस का जबड़ा सीने तक खुला। और दांतों में मोतिये के फूल फंसे हुए थे।
+4.4|R|Us ne mera chehra chhua. Maatha. Naak. Thori. Phir chhor diya. Jaise main woh na tha, jo usay chahiye tha.|उस ने मेरा चेहरा छुआ। माथा। नाक। ठोड़ी। फिर छोड़ दिया। जैसे मैं वो न था, जो उसे चाहिए था।
+4.5|H|Bhai, jhukna mat! Suna? Jhukna mat!|भाई, झुकना मत! सुना? झुकना मत!
+4.6|R|Is dafa us ne kaha hi nahi. Faisal bhai neend mein khud uth kar baithe. Aankhein band. Aur un ka sar, aahista aahista, jhukne laga.|इस दफ़ा उस ने कहा ही नहीं। फ़ैसल भाई नींद में ख़ुद उठ कर बैठे। आंखें बंद। और उन का सर, आहिस्ता आहिस्ता, झुकने लगा।
+4.7|R|Bahar murgha bola. Woh paani ban kar farsh mein utar gaya. Geela farsh, aur ek phool.|बाहर मुर्ग़ा बोला। वो पानी बन कर फ़र्श में उतर गया। गीला फ़र्श, और एक फूल।
+5.1|R|Subah main ne Bare Abba ko sab bata diya. Un ka rang ur gaya.|सुबह मैं ने बड़े अब्बा को सब बता दिया। उन का रंग उड़ गया।
+5.2|B|Kothri kis ne kholi?|کوٹھری کس نے کھولی؟
+5.3|H|Taala pehle se khula tha.|ताला पहले से खुला था।
+5.4|B|Us taale ki chaabi sirf ek insaan ke paas hai.|اس تالے کی چابی صرف ایک انسان کے پاس ہے۔
+5.5|R|Bibi Jaan wahin baithi thin. Wahi sui. Wahi phool.|बीबी जान वहीं बैठी थीं। वही सुई। वही फूल।
+5.6|B|Pachpan saal se yeh aurat har raat sehra banati hai. Kabhi kisi ne poocha, kis ke liye?|پچپن سال سے یہ عورت ہر رات سہرا بناتی ہے۔ کبھی کسی نے پوچھا، کس کے لیے؟
+5.7|H|Aap ka matlab hai, Bibi Jaan ne khud taala khola?|आप का मतलब है, बीबी जान ने ख़ुद ताला खोला?
+5.8|B|Main ne kuch nahi kaha. Magar har shaadi se pehle, woh taala khula milta hai.|میں نے کچھ نہیں کہا۔ مگر ہر شادی سے پہلے، وہ تالا کھلا ملتا ہے۔
+5.9|R|Main un ke paas baitha. Un ki ungliyan sui se chhalni thin.|मैं उन के पास बैठा। उन की उंगलियां सुई से छलनी थीं।
+5.10|H|Bibi Jaan, woh kaun hai? Kal baraat hai. Woh mere bhai ko le jayega.|बीबी जान, वो कौन है? कल बारात है। वो मेरे भाई को ले जाएगा।
+5.11|R|Unhon ne mujhe dekha. Ek aansoo phool par gira. Phir unhon ne Bare Abba ki taraf peeth kar li.|उन्हों ने मुझे देखा। एक आंसू फूल पर गिरा। फिर उन्हों ने बड़े अब्बा की तरफ़ पीठ कर ली।
+5.12|R|Aur tab, din ki roshni mein, baithak ki batti jhapki. Tip. Tip.|और तब, दिन की रोशनी में, बैठक की बत्ती झपकी। टिप। टिप।
+5.13|R|Woh andar aaya. Bare Abba ke bilkul paas se guzra. Itna paas ke un ki chaadar geeli ho gayi. Magar un ki taraf dekha tak nahi.|वो अंदर आया। बड़े अब्बा के बिल्कुल पास से गुज़रा। इतना पास कि उन की चादर गीली हो गई। मगर उन की तरफ़ देखा तक नहीं।
+5.14|R|Bare Abba ne dono haathon se apna munh daba rakha tha. Main samjha, cheekh rok rahe hain.|बड़े अब्बा ने दोनों हाथों से अपना मुंह दबा रखा था। मैं समझा, चीख़ रोक रहे हैं।
+5.15|R|Woh kothri ke darwaze par ruka, jahan sehra band tha. Us par maatha rakha. Aur ghaayab ho gaya.|वो कोठरी के दरवाज़े पर रुका, जहां सेहरा बंद था। उस पर माथा रखा। और ग़ायब हो गया।
+5.16|H|Us ne aap ko kuch nahi kaha. Kyun?|उस ने आप को कुछ नहीं कहा। क्यों?
+5.17|B|Kya matlab, kyun?|کیا مطلب، کیوں؟
+5.18|H|Us ne mera chehra bhi dekha tha. Faisal bhai ka bhi. Aap ke paas se aise guzra, jaise aap wahan hon hi nahi.|उस ने मेरा चेहरा भी देखा था। फ़ैसल भाई का भी। आप के पास से ऐसे गुज़रा, जैसे आप वहां हों ही नहीं।
+5.19|B|Main dulha nahi hoon, beta. Usay sirf sehra chahiye. Us ki jaan sehre mein hai. Aaj raat usay jala do.|میں دولہا نہیں ہوں، بیٹا۔ اسے صرف سہرا چاہیے۔ اس کی جان سہرے میں ہے۔ آج رات اسے جلا دو۔
+5.20|H|Aur agar na jala?|और अगर न जला?
+5.21|B|To subah tumhare bhai ko main nahi, kuan wapas karega.|تو صبح تمہارے بھائی کو میں نہیں، کنواں واپس کرے گا۔
+6.1|R|Teesri raat. Sehan ke tandoor mein aag thi. Main ne sehra us mein dal diya.|तीसरी रात। सेहन के तंदूर में आग थी। मैं ने सेहरा उस में डाल दिया।
+6.2|R|Lariyan jalte hue muri, jaise mutthi band hoti hai. Kuan ke andar se ek cheekh uthi. Phir sab khamosh.|लड़ियां जलते हुए मुड़ीं, जैसे मुट्ठी बंद होती है। कुएं के अंदर से एक चीख़ उठी। फिर सब ख़ामोश।
+6.3|H|Ruk jaen. Suniye.|रुक जाएं। सुनिए।
+6.4|F|Khatam ho gaya?|ختم ہو گیا؟
+6.5|R|Hum ne das minute intezar kiya. Koi tip nahi. Faisal bhai teen din baad muskuraye.|हम ने दस मिनट इंतज़ार किया। कोई टिप नहीं। फ़ैसल भाई तीन दिन बाद मुस्कुराए।
+6.6|F|Ja, so ja. Subah mera sarbala tu hi banega.|جا، سو جا۔ صبح میرا سربالا تو ہی بنے گا۔
+6.7|R|Main bistar par leta. Pehli dafa aankh lagi. Phir mujhe khushbu aayi. Taaza motiya.|मैं बिस्तर पर लेटा। पहली दफ़ा आंख लगी। फिर मुझे ख़ुशबू आई। ताज़ा मोतिया।
+6.8|R|Magar sehra to raakh ho chuka tha.|मगर सेहरा तो राख हो चुका था।
+7.1|R|Main bhaga. Faisal bhai ka bistar khaali tha. Takiya geela. Aur farsh par phoolon ki ek qatar, kuan tak.|मैं भागा। फ़ैसल भाई का बिस्तर ख़ाली था। तकिया गीला। और फ़र्श पर फूलों की एक क़तार, कुएं तक।
+7.2|R|Woh mundair par khare the. Aankhein band. Sar par sehra. Aur un ke peeche, woh.|वो मुंडेर पर खड़े थे। आंखें बंद। सर पर सेहरा। और उन के पीछे, वो।
+7.3|H|Bhai! Aankhein kholo! Bhai!|भाई! आंखें खोलो! भाई!
+7.4|R|Main ne laathi mari. Laathi toot gayi. Lariyan meri kalai par lipat gayin, barf jaisi. Main gir para. Laltain bujh gayi.|मैं ने लाठी मारी। लाठी टूट गई। लड़ियां मेरी कलाई पर लिपट गईं, बर्फ़ जैसी। मैं गिर पड़ा। लालटेन बुझ गई।
+7.5|H|Bare Abba! Madad karo! Bare Abba!|बड़े अब्बा! मदद करो! बड़े अब्बा!
+7.6|R|Bare Abba baramde mein khare the. Dono haath munh par. Woh apni jagah se nahi hile.|बड़े अब्बा बरामदे में खड़े थे। दोनों हाथ मुंह पर। वो अपनी जगह से नहीं हिले।
+7.7|H|Aap ko awaaz aa rahi hai! Aap mujhe dekh rahe hain! Kuch to bolen!|आप को आवाज़ आ रही है! आप मुझे देख रहे हैं! कुछ तो बोलें!
+7.8|R|Aur unhon ne apna munh aur zor se daba liya.|और उन्हों ने अपना मुंह और ज़ोर से दबा लिया।
+7.9|R|Faisal bhai ka ek paon hawa mein tha. Aur tab, kisi ne peeche se mera kandha pakra. Sui se chhalni ungliyan.|फ़ैसल भाई का एक पांव हवा में था। और तब, किसी ने पीछे से मेरा कंधा पकड़ा। सुई से छलनी उंगलियां।
+7.10|J|Us raat, sehre ke peeche mera dulha nahi tha.|उस रात, सेहरे के पीछे मेरा दूल्हा नहीं था।
+7.11|R|Pachpan saal baad, ek jumla. Woh dulhe nahi maar raha tha. Woh ek chehra dhoond raha tha.|पचपन साल बाद, एक जुमला। वो दूल्हे नहीं मार रहा था। वो एक चेहरा ढूंढ रहा था।
+7.12|R|Aur mera bhai, bilkul Bare Abba ki jawani tha.|और मेरा भाई, बिल्कुल बड़े अब्बा की जवानी था।
+8.1|R|Main ne Faisal bhai ke sar se sehra khencha, aur apne sar par bandh liya.|मैं ने फ़ैसल भाई के सर से सेहरा खींचा, और अपने सर पर बांध लिया।
+8.2|R|Lariyan ruk gayin. Faisal bhai ghaas par gir gaye. Aur woh, aahista se, meri taraf mura.|लड़ियां रुक गईं। फ़ैसल भाई घास पर गिर गए। और वो, आहिस्ता से, मेरी तरफ़ मुड़ा।
+8.3|F|Haris? Sehra tere sar par kyun hai?|حارث؟ سہرا تیرے سر پر کیوں ہے؟
+8.4|H|Bhai, kuch bhi ho jaye, meri taraf mat aana.|भाई, कुछ भी हो जाए, मेरी तरफ़ मत आना।
+8.5|R|Main mura, aur haveli ki taraf chalne laga. Peeche, tip. Tip.|मैं मुड़ा, और हवेली की तरफ़ चलने लगा। पीछे, टिप। टिप।
+8.6|G|Jhuko.|झुको।
+8.7|R|Main nahi jhuka.|मैं नहीं झुका।
+8.8|G|Jhuko. Sehra theek kar doon.|झुको। सेहरा ठीक कर दूं।
+8.9|R|Us ki saans se meri gardan jam rahi thi. Saamne Bare Abba the. Motiye wali aankhon se unhein sirf ek dulha nazar aa raha tha.|उस की सांस से मेरी गर्दन जम रही थी। सामने बड़े अब्बा थे। मोतिये वाली आंखों से उन्हें सिर्फ़ एक दूल्हा नज़र आ रहा था।
+8.10|H|Bare Abba, main hoon. Haris. Bhai bach gaya. Sab khatam ho gaya.|बड़े अब्बा, मैं हूं। हारिस। भाई बच गया। सब ख़त्म हो गया।
+8.11|R|Un ke haath munh se hat gaye. Unhon ne lambi saans li.|उन के हाथ मुंह से हट गए। उन्हों ने लंबी सांस ली।
+8.12|H|Bas, mera sehra tedha ho gaya hai.|बस, मेरा सेहरा टेढ़ा हो गया है।
+8.13|R|Main jaanta tha woh kya kahenge. Unhon ne saari zindagi yahi kaha tha.|मैं जानता था वो क्या कहेंगे। उन्हों ने सारी ज़िंदगी यही कहा था।
+8.14|R|Yeh wohi haath the jinhon ne mujhe chalna sikhaya tha. Main ab bhi unhein rok sakta tha. Main ne nahi roka.|ये वही हाथ थे जिन्हों ने मुझे चलना सिखाया था। मैं अब भी उन्हें रोक सकता था। मैं ने नहीं रोका।
+8.15|B|Jhuko, beta. Theek kar doon.|جھکو، بیٹا۔ ٹھیک کر دوں۔
+8.16|R|Mere kandhon ke oopar se lariyan guzrin. Ek ek kar ke. Bare Abba ki taraf.|मेरे कंधों के ऊपर से लड़ियां गुज़रीं। एक एक कर के। बड़े अब्बा की तरफ़।
+8.17|G|Bhai.|भाई।
+8.18|B|Sikandar? Sikandar, mujhe maaf kar de. Zameen sirf bare bete ko milni thi. Main ne bas, ek dhakka diya tha.|سکندر؟ سکندر، مجھے معاف کر دے۔ زمین صرف بڑے بیٹے کو ملنی تھی۔ میں نے بس، ایک دھکا دیا تھا۔
+8.19|R|Sikandar ne apne maathe se sehra utara. Daraaron ke andar se roshni nikli. Us ne woh sehra apne bhai ke sar par rakh diya.|सिकंदर ने अपने माथे से सेहरा उतारा। दरारों के अंदर से रोशनी निकली। उस ने वो सेहरा अपने भाई के सर पर रख दिया।
+8.20|G|Ab theek hai.|अब ठीक है।
+8.21|R|Woh unhein kuan tak le gaya. Bare Abba ne mera naam pukara. Do dafa. Main ne jawab nahi diya.|वो उन्हें कुएं तक ले गया। बड़े अब्बा ने मेरा नाम पुकारा। दो दफ़ा। मैं ने जवाब नहीं दिया।
+8.22|R|Mundair par Sikandar ne mur kar dekha. Mujhe nahi. Bibi Jaan ko.|मुंडेर पर सिकंदर ने मुड़ कर देखा। मुझे नहीं। बीबी जान को।
+8.23|R|Phir us ke haath raakh hone lage. Phir baazu. Phir seena. Aakhir mein sirf do aankhein reh gayin. Insaan ki aankhein. Phir woh bhi bujh gayin.|फिर उस के हाथ राख होने लगे। फिर बाज़ू। फिर सीना। आख़िर में सिर्फ़ दो आंखें रह गईं। इंसान की आंखें। फिर वो भी बुझ गईं।
+8.24|R|Kuan khamosh tha. Aur kahin door, ek parinda bola.|कुआं ख़ामोश था। और कहीं दूर, एक परिंदा बोला।
+9.1|R|Faisal bhai ki baraat baghair sehre ke gayi. Gaon ko hum ne bataya, Bare Abba raat ko kuan mein gir gaye.|फ़ैसल भाई की बारात बग़ैर सेहरे के गई। गांव को हम ने बताया, बड़े अब्बा रात को कुएं में गिर गए।
+9.2|R|Us din ke baad main ne kisi ko apna kaalar theek nahi karne diya.|उस दिन के बाद मैं ने किसी को अपना कॉलर ठीक नहीं करने दिया।
+9.3|R|Chaalis din baad, main ne Bibi Jaan se woh baat poochi jo mujhe sone nahi deti thi.|चालीस दिन बाद, मैं ने बीबी जान से वो बात पूछी जो मुझे सोने नहीं देती थी।
+9.4|H|Bibi Jaan, ek sawal hai. Bas ek.|बीबी जान, एक सवाल है। बस एक।
+9.5|H|Sehra to main ne jala diya tha. Phir doosra, Faisal bhai ke sirhane kis ne rakha?|सेहरा तो मैं ने जला दिया था। फिर दूसरा, फ़ैसल भाई के सिरहाने किस ने रखा?
+9.6|R|Unhon ne sui mein dhaaga dala.|उन्हों ने सुई में धागा डाला।
+9.7|J|Main har shaadi par usay bulati thi, beta. Har dafa socha, is dafa woh sahi chehra pehchan lega.|मैं हर शादी पर उसे बुलाती थी, बेटा। हर दफ़ा सोचा, इस दफ़ा वो सही चेहरा पहचान लेगा।
+9.8|R|Taya Akbar. Chacha Nasir. Un ke apne bete.|ताया अकबर। चाचा नासिर। उन के अपने बेटे।
+9.9|R|Ab aap batayein. Bibi Jaan mazloom thin, ya mujrim?|अब आप बताएं। बीबी जान मज़लूम थीं, या मुजरिम?

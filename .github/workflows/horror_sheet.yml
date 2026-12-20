@@ -1,0 +1,89 @@
+# CHARACTER SHEET wali kahani: release ki up_*.jpg -> sprites -> test sheet ya poori video (intro + disclaimer ke saath)
+name: horror_sheet
+on:
+  workflow_dispatch:
+    inputs:
+      vid: { description: "folder", required: true }
+      mode: { description: "cut, test, clip (times = 'shuru aakhir') ya final", required: true, default: "test" }
+      times: { description: "test ke waqt (sec), ya all", required: false, default: "all" }
+      out: { description: "final file", required: false, default: "out.mp4" }
+permissions: { contents: write }
+env: { GH_TOKEN: "${{ github.token }}" }
+jobs:
+  cut:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with: { sparse-checkout: "horror/${{ inputs.vid }}\nhorror/engine" }
+      - { id: c, uses: actions/cache@v4, with: { path: "horror/${{ inputs.vid }}/sp", key: "sp-${{ inputs.vid }}-${{ hashFiles(format('horror/{0}/cut.py', inputs.vid), format('horror/{0}/names.json', inputs.vid), format('horror/{0}/src9/*', inputs.vid), 'horror/engine/kinara.py') }}" } }
+      - working-directory: horror/${{ inputs.vid }}
+        run: |
+          mkdir -p up; gh release download "horror-${{ inputs.vid }}" -p 'up_*.jpg' -D up; cd up; for f in up_*; do mv "$f" "${f#up_}"; done; cd ..; ls up
+          if [ "${{ steps.c.outputs.cache-hit }}" != true ]; then pip install -q numpy opencv-python-headless onnxruntime; python cut.py; gh release upload "horror-${{ inputs.vid }}" grid1.jpg grid2.jpg --clobber; fi
+          mkdir -p pk/up; mv up/*.jpg pk/up/; rm -f pk/up/s_* pk/up/m_*; cp -r sp pk/sp; tar cf sp.tar -C pk .
+      - { uses: actions/upload-artifact@v4, with: { name: sp, path: "horror/${{ inputs.vid }}/sp.tar", retention-days: 3, compression-level: 0 } }
+  render:
+    if: inputs.mode != 'cut'
+    needs: cut
+    runs-on: ubuntu-latest
+    timeout-minutes: 170
+    strategy:
+      fail-fast: true
+      matrix: { idx: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19] }
+    steps:
+      - uses: actions/checkout@v4
+        with: { sparse-checkout: "horror/${{ inputs.vid }}\nhorror/_fx\nhorror/engine\nfonts" }
+      - { uses: actions/download-artifact@v4, with: { name: sp, path: "horror/${{ inputs.vid }}" } }
+      - run: |
+          (sudo apt-get update -qq; sudo apt-get install -y -qq ffmpeg fonts-open-sans >/dev/null) & pip install -q numpy opencv-python-headless pillow & wait
+          echo "CAPFONT=$(fc-list | grep -i 'OpenSans-Bold.ttf' | head -1 | cut -d: -f1)" >> $GITHUB_ENV
+      - working-directory: horror/${{ inputs.vid }}
+        run: |
+          tar xf sp.tar; cp ../_fx/horror_fx.py .; mkdir -p parts; I=${{ matrix.idx }}
+          for k in lights_out ink scare dread; do grep -q "$k(" anim.py shots.py || { echo "::error::$k use nahi hua"; exit 1; }; done
+          P=$(nproc); [ $P -gt 4 ] && P=4
+          if [ "${{ inputs.mode }}" = final ] || [ "${{ inputs.mode }}" = clip ]; then
+            if [ "${{ inputs.mode }}" = clip ]; then export CLIP="${{ inputs.times }}"; fi
+            p=""; for j in $(seq 0 $((P-1))); do python anim.py $((I*P+j)) $((20*P)) & p="$p $!"; done; for q in $p; do wait $q; done
+            for j in $(seq 0 $((P-1))); do k=$((I*P+j)); mv seg$k.mp4 parts/seg$(printf %03d $k).mp4; done
+          else python anim.py test $I 20 "${{ inputs.times }}"; fi
+      - { uses: actions/upload-artifact@v4, with: { name: "part-${{ matrix.idx }}", path: "horror/${{ inputs.vid }}/parts", retention-days: 2 } }
+  join:
+    if: inputs.mode != 'cut'
+    needs: render
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with: { sparse-checkout: "horror/${{ inputs.vid }}\nhorror/_intro" }
+      - { uses: actions/download-artifact@v4, with: { pattern: "part-*", path: parts, merge-multiple: true } }
+      - run: |
+          sudo apt-get update -qq; sudo apt-get install -y -qq ffmpeg >/dev/null; V="${{ inputs.vid }}"; O="${{ inputs.out }}"
+          if [ "${{ inputs.mode }}" = final ]; then
+            for f in $(ls parts/*.mp4 | sort); do echo "file '$f'" >> list.txt; done
+            bash horror/_intro/wrap.sh list.txt "horror/$V/mix.flac"
+            ffmpeg -v error -y -f concat -safe 0 -i list.txt -i full.flac -map 0:v -map 1:a -c:v copy -c:a aac -b:a 256k -movflags +faststart -shortest "$O"
+            ffprobe -v error -show_entries stream=codec_name,width,height,duration -of csv=p=0 "$O"; ls -la "$O"
+            D=$(ffprobe -v error -show_entries format=duration -of csv=p=0 "$O")
+            ffmpeg -v error -y -i "$O" -vf "fps=$(awk "BEGIN{print 119/$D}"),scale=320:-1,tile=10x12" -frames:v 1 "check_$V.jpg"
+            ffmpeg -v info -i "$O" -vf blackdetect=d=1.2:pix_th=.08 -af volumedetect -f null - 2>&1 | grep -E "black_start|volume" | tail -30 | tee check.txt
+            gh release upload "horror-$V" "$O" "check_$V.jpg" check.txt --clobber
+          elif [ "${{ inputs.mode }}" = clip ]; then
+            for f in $(ls parts/*.mp4 | sort); do echo "file '$f'" >> list.txt; done; set -- ${{ inputs.times }}; n=0; F=""; C=""
+            while [ $# -ge 2 ]; do F="$F[0:a]atrim=$1:$2,asetpts=PTS-STARTPTS,aresample=48000[a$n];"; C="$C[a$n]"; n=$((n+1)); shift 2; done
+            ffmpeg -v error -y -i "horror/$V/mix.flac" -af "apad=pad_dur=20" long.wav
+            ffmpeg -v error -y -i long.wav -filter_complex "$F${C}concat=n=$n:v=0:a=1[o]" -map "[o]" a.wav
+            ffmpeg -v error -y -f concat -safe 0 -i list.txt -i a.wav -map 0:v -map 1:a -c:v copy -c:a aac -b:a 224k -movflags +faststart "$O"
+            ffmpeg -v error -y -i "$O" -vf "fps=2,scale=480:-1,tile=6x12" -frames:v 1 "check_clip.jpg"; gh release upload "horror-$V" "$O" check_clip.jpg --clobber
+          else
+            pip install -q pillow; python - <<'PY'
+          import glob
+          from PIL import Image
+          F=sorted(glob.glob("parts/*.jpg")); n=48; c=6
+          for s in range(0,len(F),n):
+              I=[Image.open(f) for f in F[s:s+n]]; w,h=I[0].size; M=Image.new("RGB",(w*c,h*(-(-len(I)//c))))
+              for i,m in enumerate(I): M.paste(m,(i%c*w,i//c*h))
+              M.save(f"test{s//n}.jpg",quality=84)
+          PY
+            gh release upload "horror-$V" test*.jpg --clobber
+          fi

@@ -1,0 +1,28 @@
+# horror/<vid>/src9/*.jpg -> 4x saaf -> release horror-<vid> par up_<naam>.jpg
+name: horror_up
+on:
+  workflow_dispatch:
+    inputs:
+      vid: { description: "folder", required: true }
+      names: { description: 'JSON list', required: true }
+permissions: { contents: write }
+env: { GH_TOKEN: "${{ github.token }}" }
+jobs:
+  rel:
+    runs-on: ubuntu-latest
+    steps:
+      - run: gh release view "horror-${{ inputs.vid }}" -R "${{ github.repository }}" >/dev/null 2>&1 || gh release create "horror-${{ inputs.vid }}" -R "${{ github.repository }}" --title "horror-${{ inputs.vid }}" --notes "horror"
+  up:
+    needs: rel
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    strategy:
+      fail-fast: false
+      matrix: { n: "${{ fromJSON(inputs.names) }}" }
+    steps:
+      - uses: actions/checkout@v4
+        with: { sparse-checkout: "horror/${{ inputs.vid }}" }
+      - working-directory: horror/${{ inputs.vid }}
+        run: |
+          pip install -q numpy opencv-python-headless onnxruntime; python up.py "${{ matrix.n }}"
+          cp "up/${{ matrix.n }}.jpg" "/tmp/up_${{ matrix.n }}.jpg"; gh release upload "horror-${{ inputs.vid }}" "/tmp/up_${{ matrix.n }}.jpg" --clobber
