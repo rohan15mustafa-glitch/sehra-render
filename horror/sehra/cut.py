@@ -147,7 +147,7 @@ if __name__ == "__main__":
                     NM.setdefault("_got", {})[f"{n}:{q}"] = m
         elif n.startswith(("m_", "p_", "fg_")):
             im = cv2.imread(f)
-            try: o = key(im, all_=n.startswith(("p_mehman", "fg_", "m_haath")))
+            try: o = key(im, all_=n.startswith(("p_mehman", "fg_", "m_haath", "m_k_aankh", "m_k_raakh")))
             except ValueError: o = np.dstack([im.astype(np.float32), np.full(im.shape[:2], 255, np.float32)])   # pink nahi: poori tasveer
             if max(o.shape[:2]) > 3600: o = cv2.resize(o, None, fx=.6, fy=.6, interpolation=cv2.INTER_AREA)
             G2.append(label(save(n, o), n))
