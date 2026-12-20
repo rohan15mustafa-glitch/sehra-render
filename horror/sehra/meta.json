@@ -8,7 +8,8 @@
 "7.10": 2.3,
 "7.11": 2.3,
 "8.16": 2.3,
-"9.9": 1.8
+"9.9": 1.8,
+"8.21c": 1.8
 },
 "jhatka": {
 "0.5": "halka",
@@ -21,7 +22,8 @@
 "5.13": "halka",
 "6.8": "HAAN",
 "8.2": "halka",
-"8.16": "HAAN"
+"8.16": "HAAN",
+"8.21c": "HAAN"
 },
 "harkat": {
 "0.1": "Andheri haveli, darwaze par genda ke haar hawa mein hilte",

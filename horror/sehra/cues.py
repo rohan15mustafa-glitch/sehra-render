@@ -99,6 +99,8 @@ for u in CUE["sab"]:add(BASS,u,.5);add(drip(),u,.4)
 add(creak(1.,180),wd("8.1","bandh"),.2);tips(wd("8.5","tip"),end("8.5")+1.5,.8,.4);hb(at("8.6"),end("8.10"),.42,.85);add(breath(1.8,.5,1.),at("8.9")+.5,.25)
 CUE["khamosh"]=end("8.15")+.05;CUE["s7"]=at("8.16")-.05;big(CUE["s7"],1.);add(WH,at("8.16")+1,.25)
 CUE["roshni"]=wd("8.19","roshni")-.1;add(fx("magic/magic-transition-sweep.mp3"),CUE["roshni"],.3);rise(CUE["roshni"]+2.5,2.5,.18)
+CUE["khoon0"]=at("8.21b");add(scream(1.6),wd("8.21b","cheekh"),.5);add(crack(1.3,.6),wd("8.21b","haddi"),.6);add(knock(.9),wd("8.21b","gira"),.5)
+CUE["khoon"]=at("8.21c")-.05;big(CUE["khoon"],1.);tips(at("8.21c")+1.5,end("8.21c")+.5,.6,.35)
 CUE["raakh"]=at("8.23");add(fx("magic/fairy-magic-sparkle.mp3"),CUE["raakh"]+1,.2);add(WH,CUE["raakh"]+.5,.2)
 for k in range(6):add(chirp(),wd("8.24","parinda")+.2+k*.25,.12,.3)
 # 9 AAKHIR

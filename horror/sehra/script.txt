@@ -138,6 +138,8 @@
 8.19|R|Sikandar ne apne maathe se sehra utara. Daraaron ke andar se roshni nikli. Us ne woh sehra apne bhai ke sar par rakh diya.|सिकंदर ने अपने माथे से सेहरा उतारा। दरारों के अंदर से रोशनी निकली। उस ने वो सेहरा अपने भाई के सर पर रख दिया।
 8.20|G|Ab theek hai.|अब ठीक है।
 8.21|R|Woh unhein kuan tak le gaya. Bare Abba ne mera naam pukara. Do dafa. Main ne jawab nahi diya.|वो उन्हें कुएं तक ले गया। बड़े अब्बा ने मेरा नाम पुकारा। दो दफ़ा। मैं ने जवाब नहीं दिया।
+8.21b|R|Kuan ke andar se ek cheekh uthi. Phir haddi tootne ki awaaz. Phir kuch mundair par aa kar gira.|कुएं के अंदर से एक चीख़ उठी। फिर हड्डी टूटने की आवाज़। फिर कुछ मुंडेर पर आ कर गिरा।
+8.21c|R|Bare Abba ka haath. Kalai se kata hua, khoon mein lathpath. Aur us ki ungliyan ab bhi munh dabane ki koshish kar rahi thin.|बड़े अब्बा का हाथ। कलाई से कटा हुआ, ख़ून में लथपथ। और उस की उंगलियां अब भी मुंह दबाने की कोशिश कर रही थीं।
 8.22|R|Mundair par Sikandar ne mur kar dekha. Mujhe nahi. Bibi Jaan ko.|मुंडेर पर सिकंदर ने मुड़ कर देखा। मुझे नहीं। बीबी जान को।
 8.23|R|Phir us ke haath raakh hone lage. Phir baazu. Phir seena. Aakhir mein sirf do aankhein reh gayin. Insaan ki aankhein. Phir woh bhi bujh gayin.|फिर उस के हाथ राख होने लगे। फिर बाज़ू। फिर सीना। आख़िर में सिर्फ़ दो आंखें रह गईं। इंसान की आंखें। फिर वो भी बुझ गईं।
 8.24|R|Kuan khamosh tha. Aur kahin door, ek parinda bola.|कुआं ख़ामोश था। और कहीं दूर, एक परिंदा बोला।
